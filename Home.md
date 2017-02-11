@@ -12,9 +12,9 @@ ECommerce Search on ILoveZappos App-
 
 <strong>Special Features Used:</strong>
 <ol>
-<li>1. Data Biniding </li> 
-<li>2. Retrofit 2.0 </li>
-<li>3. Animation - rotation, scaling, translation, elevation </li>
-<li>4. Bluetooth Module implemented </li>
-<li>5. Networking Module implemented for socket programming </li>
-<li>6. Signin options with security - OAuth 2.0 protocol </li>
+<li> Data Biniding </li> 
+<li> Retrofit 2.0 </li>
+<li> Animation - rotation, scaling, translation, elevation </li>
+<li> Bluetooth Module implemented </li>
+<li> Networking Module implemented for socket programming </li>
+<li> Signin options with security - OAuth 2.0 protocol </li>
