@@ -1,6 +1,6 @@
 # Welcome to the ILoveZappos wiki!
 
-ECommerce Search on ILoveZappos App- 
+### ECommerce Search on ILoveZappos App- 
 
 <p align="justify">An app that supports an ECommerce portal in order to query for different shopping items and to display the best out of the available options. This app also provides a functionality of sharing this result with nearby users via Bluetooth. This app makes use of Retrofit 2.0 API and includes advanced concepts such as Data Binding for callbacks and animations.</p>
 
