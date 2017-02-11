@@ -1,4 +1,4 @@
-Welcome to the ILoveZappos wiki!
+# Welcome to the ILoveZappos wiki!
 
 ECommerce Search on ILoveZappos App- 
 
