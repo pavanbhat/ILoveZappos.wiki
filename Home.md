@@ -11,9 +11,10 @@ ECommerce Search on ILoveZappos App-
 <p align="justify">The animation of the floating action buttons on the product page results into it turning 45 degrees and popping another floating action button for sharing the device details via bluetooth. This button press results into listing a host of bluetooth devices being populated on an activity as a list on clicking which sends the details of the product to another device via bluetooth.</p>
 
 <strong>Special Features Used:</strong>
-1. Data Biniding </br>
-2. Retrofit 2.0 </br>
-3. Animation - rotation, scaling, translation, elevation </br>
-4. Bluetooth Module implemented </br>
-5. Networking Module implemented for socket programming </br>
-6. Signin options with security - OAuth 2.0 protocol </br>
+<ol>
+<li>1. Data Biniding </li> 
+<li>2. Retrofit 2.0 </li>
+<li>3. Animation - rotation, scaling, translation, elevation </li>
+<li>4. Bluetooth Module implemented </li>
+<li>5. Networking Module implemented for socket programming </li>
+<li>6. Signin options with security - OAuth 2.0 protocol </li>
